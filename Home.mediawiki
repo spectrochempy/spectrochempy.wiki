@@ -1,8 +1,12 @@
 = Welcome to the SpectroChemPy WIKI! = 
 
-* [[Frequently Asked Questions (FAQ)]]
-** [[Frequently Asked Questions (FAQ)#general|General]]
-*** [[Frequently Asked Questions (FAQ)#Where_are_the_Preferences_saved|Where are the Preferences saved?]]
-** [[Frequently Asked Questions (FAQ)#code-usage|Code usage]]
-* [[Developer's pages]] 
+----
+* Frequently Asked Questions (FAQ)
+** General
+*** [[Where are the Preferences saved?]]
+** Code usage
+*** [[How to specify a plot with abscissa in ascending or descending order?]]
+*** [[How to get the index from a coordinate?]]
+----
+* Developer's pages
 
