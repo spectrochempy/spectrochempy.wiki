@@ -7,7 +7,7 @@
 
 * [[Where are the Preferences saved?]]
 
-## Code usage
+### Code usage
 
 * [[How to specify a plot with abscissa in ascending or descending order?]]
 * [[How to get the index from a coordinate?]]
