@@ -18,5 +18,3 @@ $ nano spectrochempy.ini
 ```
 or whatever you prefer to read and edit a text file.
 
-----
-[[Home]]
