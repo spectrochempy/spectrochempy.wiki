@@ -1,6 +1,6 @@
 * [[Frequently Asked Questions (FAQ)]]
-** [[Frequently Asked Questions (FAQ)#Général|Général]]
-** [[Frequently Asked Questions (FAQ)#Général|Général]]
+** [[Frequently Asked Questions (FAQ)#General|General]]
+** [[Frequently Asked Questions (FAQ)#code-usage|Code usage]]
 * [[Developer's pages]] 
 
 
