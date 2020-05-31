@@ -9,5 +9,3 @@ Conversely, other plots use by default the ascending order, but this can also be
 ``` python
 X.plot(reverse=True)
 ```
------
-[[Home]]
