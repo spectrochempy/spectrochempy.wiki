@@ -1,4 +1,4 @@
-By default NDDataset with wavenumbers (infrared) or ppm units (NMR) are plotted with coords in descending order. This can be prevented by passing reverse=False:
+By default NDDataset with wavenumbers (infrared) or ppm units (NMR) are plotted with coords in descending order. This can be prevented by passing `reverse=False`:
 
 ``` python
 X.plot(reverse=False)
