@@ -2,6 +2,7 @@
 
 * [[Frequently Asked Questions (FAQ)]]
 ** [[Frequently Asked Questions (FAQ)#general|General]]
+*** [[Frequently Asked Questions (FAQ)#Where_are_the_Preferences_saved|Where are the Preferences saved?]]
 ** [[Frequently Asked Questions (FAQ)#code-usage|Code usage]]
 * [[Developer's pages]] 
 
