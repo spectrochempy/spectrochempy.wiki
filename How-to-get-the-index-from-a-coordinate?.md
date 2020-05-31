@@ -1,4 +1,4 @@
-The index of a wavelength (or any other type of coord) can be obtained by the '''loc2index()''' method which will return the index corresponding to the closest value:
+The index of a wavelength (or any other type of coord) can be obtained by the `loc2index()` method which will return the index corresponding to the closest value:
 
 ``` python
 
