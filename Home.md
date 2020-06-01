@@ -32,6 +32,7 @@
 * [[Make pull request to the master GitHub repo]]
 * [[Conda Build and anaconda upload]]
 * [[Wheels building and Pypi uploading]]
+* [[Building Documentation]]
 * [[TravisCI]]
 * [[Code Climate]]
 * [[LGTM]]
