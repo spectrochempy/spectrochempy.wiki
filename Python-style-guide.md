@@ -5,15 +5,16 @@ Todo
 
 We try to follow the PEP8 style guide (https://www.python.org/dev/peps/pep-0008/). 
 
-This ca be checked directly in PyCharm with code inspection tools, but also and may be more quickly using the 
+This can be checked directly in PyCharm with code inspection tools, but also and may be more quickly using the 
 `flake8` package (https://flake8.pycqa.org/en/latest/), running in the terminal and from the root directory of SpectroChemPy: 
 
 ``` shell
-flake8
+$ conda install flake8 -y
+$ flake8
 ``` 
 or 
 ```
-flake8 path/to/code/to/check
+$ flake8 path/to/code/to/check
 ```
 
 However we have some deviation with respect to this strict  rules, and the most important is the line width that is been set in SpectroChemPy to `120 characters` instead of 72 in the PEP8 convention. 
