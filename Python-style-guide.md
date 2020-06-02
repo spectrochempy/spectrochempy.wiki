@@ -20,5 +20,5 @@ However we have some deviation with respect to this strict  rules, and the most 
 
 Also sometimes it is necessary to bypass some rules, such the one requiring all imports made at the top of each modules. To bypass this convention, sometimes we use the following : `# noqa E402` on the line affected.
 
-The configuration settings for flake 8 are in `setup.cfg`.
+The configuration settings for flake8 are in `setup.cfg`.
 
