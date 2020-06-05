@@ -28,7 +28,7 @@ To check whether or not *git* is correctly installed, use:
 
 Once your installation of **git** is complete, it may be useful (and we recommend it) to install a GUI client for the git version system.
 
-We have been using `SourceTree client <https://www.sourcetreeapp.com>`_
+We have been using [SourceTree client](https://www.sourcetreeapp.com)
 (which can be installed on both Windows and Mac operating systems).
 To configure and learn how to use the sourcetree GUI application, you can consult
 this [tutorial](https://confluence.atlassian.com/bitbucket/tutorial-learn-bitbucket-with-sourcetree-760120235.html)
