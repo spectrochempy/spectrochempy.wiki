@@ -16,7 +16,7 @@ Depending on your operating system you may refer to these pages for installation
 
         sudo apt-get install git
 
-* Alternatively, once miniconda or anaconda is installed (see [miniconda installation wiki page](#Install-and-configure-miniconda)), one can use conda to install git:
+* Alternatively, once miniconda or anaconda is installed (see [[Install-and-configure-miniconda]]), one can use conda to install git:
 
         conda install git
 
