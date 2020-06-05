@@ -22,7 +22,7 @@ There are several ways to do so, depending on your programming knowledge and/or 
 * request improvements or new features
 
 These are minimal contributions, but they would help us so much to maintain a functional application 
-( [see below](#how-to-contribute?) ).
+( [see below](#how-to-contribute) ).
 
 In this WIKI, we will also talk about more advanced topics concerning contributions such as:
 
