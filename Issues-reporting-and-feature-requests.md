@@ -18,15 +18,15 @@ Bug reports should :
 1.  Include a short stand-alone Python snippet reproducing the problem.
 You can format the code using [GitHub Flavored Markdown](http://github.github.com/github-flavored-markdown/)
 
-    import spectrochemistry as scp
-    nd = scp.NDDataset(...)
-    ...
+        import spectrochemistry as scp
+        nd = scp.NDDataset(...)
+        ...
 
 2.  Include the full version string of |scpy|. You can use the
     built-up property
 
-    import spectrochemistry as scp
-    scp.version
+        import spectrochemistry as scp
+        scp.version
 
 3. Explain why the current behaviour is bad/unwanted and what you expect instead.
 
