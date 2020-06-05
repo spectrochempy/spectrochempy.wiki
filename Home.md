@@ -40,9 +40,9 @@ In this WIKI, we will also talk about more advanced topics concerning contributi
 
 #### Contribute to the code
 
-* [[Fork our GitHub repository]]
 * [[Install and configure miniconda]]
 * [[Install and configure PyCharm]]
+* [[Fork and clone our GitHub repository]]
 * [[Python style guide]]
 * [[Add new methods to SpectroChemPy]]
 * [[Code testing and coverage]]
