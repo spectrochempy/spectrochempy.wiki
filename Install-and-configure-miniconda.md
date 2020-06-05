@@ -19,11 +19,10 @@ That's why we'll rather turn to [Miniconda](https://docs.conda.io/projects/conda
 
 To work on the SpectroChemPy, packages from different conda channel repositories must be installed. To simplify the task, we advise you to install to configure conda only once at first to avoid having to specify the channels each time : 
 
-    conda config --set always_yes yes --set changeps1 no
     conda update -n base conda
-    conda config --add channels conda-forge
-    conda config --add channels cantera
     conda config --add channels spectrocat
+    conda config --add channels conda-forge
+    conda config --add channels cantera   
     conda config --set channel_priority flexible
 
 You can find the resulting configuration yaml file in you home directory: `$HOME/.condarc`. 
